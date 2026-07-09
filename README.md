@@ -1,5 +1,15 @@
 # ДЗ #9
 
+## Demo
+
+GitHub Pages demo:
+
+```text
+https://andrii-dolzhenko.github.io/js-homework-09-dom-events/
+```
+
+The demo page runs `src/main.js` in the browser and shows `console.log` output directly on the page.
+
 ## 1. Завантажуємо репозиторій та розгортаємо проект
 
 `npm install`
@@ -13,6 +23,8 @@ _yarn повинен бути встановлений глобально, це 
 `npm i -g yarn`
 
 ## 2. Виконуємо задачі для .js файлів
+
+[main.js](src%2Fmain.js)
 
 ## 3. Запускаємо тести
 
